@@ -2,7 +2,7 @@
 name = "baiiplus"
 version = "1.0.1"
 description = "An independent BA II Plus-style financial calculator for Windows."
-authors = ["Khash"]
+authors = ["Khashayar Badiee"]
 readme = "README.md"
 packages = [{ include = "baiiplus", from = "src" }]
 
