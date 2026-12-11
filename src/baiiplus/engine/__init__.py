@@ -1,0 +1,1 @@
+"""Pure-Python calculation engine for the BA II Plus calculator."""

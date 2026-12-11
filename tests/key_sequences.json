@@ -1,0 +1,106 @@
+[
+  {
+    "keys": "7 mul lparen 3 add 5 rparen equals",
+    "expected": 56.0
+  },
+  {
+    "keys": "7 mul lparen 3 add 5 equals",
+    "expected": 56.0
+  },
+  {
+    "keys": "2 mul lparen 3 add lparen 4 mul 5 rparen rparen equals",
+    "expected": 46.0
+  },
+  {
+    "keys": "4 5 3 mul 4 percent equals",
+    "expected": 18.12
+  },
+  {
+    "keys": "1 4 div 2 5 percent equals",
+    "expected": 56.0
+  },
+  {
+    "keys": "4 9 8 add 7 percent equals",
+    "expected": 532.86
+  },
+  {
+    "keys": "6 9 decimal 9 9 sub 1 0 percent equals",
+    "expected": 62.991
+  },
+  {
+    "keys": "5 0 percent",
+    "expected": 0.5
+  },
+  {
+    "keys": "5 2 2nd add 5 equals",
+    "expected": 2598960.0
+  },
+  {
+    "keys": "8 2nd sub 3 equals",
+    "expected": 336.0
+  },
+  {
+    "keys": "2 add 3 equals sign",
+    "expected": -5.0
+  },
+  {
+    "keys": "sign 5",
+    "expected": -5.0
+  },
+  {
+    "keys": "2 mul sign 3 equals",
+    "expected": -6.0
+  },
+  {
+    "keys": "3 add 8 2nd percent equals 7 equals",
+    "expected": 15.0
+  },
+  {
+    "keys": "3 add 8 2nd percent percent equals 7 equals",
+    "expected": 7.56
+  },
+  {
+    "keys": "3 mul 8 2nd percent equals sqrt 4 equals",
+    "expected": 4.0
+  },
+  {
+    "keys": "2nd decimal down down down down 2nd enter 2nd cpt 2 yx 3 2nd add 2 equals",
+    "expected": 8.0
+  },
+  {
+    "keys": "3 add mul 4 equals",
+    "expected": 12.0
+  },
+  {
+    "keys": "1 2 3 right",
+    "expected": 12.0
+  },
+  {
+    "keys": "9 sto 1 2 3 rcl 1",
+    "expected": 9.0
+  },
+  {
+    "keys": "9 sto 1 3 sto add 1 rcl 1",
+    "expected": 12.0
+  },
+  {
+    "keys": "0 decimal 2 invh lparen",
+    "expected": 11.5369590328
+  },
+  {
+    "keys": "0 decimal 5 2nd invh lparen",
+    "expected": 0.52109530549
+  },
+  {
+    "keys": "2nd decimal down down down down 2nd enter 2nd cpt 3 add 2 mul 4 equals",
+    "expected": 11.0
+  },
+  {
+    "keys": "2nd decimal down 2nd enter 2nd cpt 1 2nd lparen",
+    "expected": 0.8414709848078965
+  },
+  {
+    "keys": "2 add 3 2nd sign enter 4 equals",
+    "expected": 4.0
+  }
+]

@@ -1,0 +1,7 @@
+/* BA II Plus calculator stylesheet
+   Most visual rendering is done via custom paint in keypad.py and display.py;
+   this stylesheet sets the base widget look. */
+
+QWidget {
+    font-family: "Segoe UI", sans-serif;
+}
